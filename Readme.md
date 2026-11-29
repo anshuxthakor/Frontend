@@ -1,6 +1,6 @@
 # Frontend Learning Repository
 
-A personal frontend development learning repository containing exercises, experiments, notes, and small projects built while learning modern web development.
+A frontend development learning repository containing exercises, experiments, notes, and small projects built while learning modern web development.
 
 This repository documents my progress from basic JavaScript and DOM manipulation to React, Redux Toolkit, TypeScript, API integration, routing, authentication, and feature-based application architecture.
 
