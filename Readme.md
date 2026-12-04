@@ -1757,7 +1757,7 @@ Possible future improvements include:
 - Adding a root-level project index.
 - Adding a license file.
 - Adding reusable configuration files.
-- Adding shared components between projects where appropriate.
+- Adding shared components between projects where appropriate and needed.
 
 ---
 
