@@ -1,4 +1,4 @@
-# Frontend Learning Repository
+# Frontend Repository
 
 A frontend development learning repository containing exercises, experiments, notes, and small projects built while learning modern web development.
 
